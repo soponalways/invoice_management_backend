@@ -1,0 +1,21 @@
+{
+  "name": "invoice_backend",
+  "version": "1.0.0",
+  "description": "This is an invoice management system ",
+  "license": "ISC",
+  "author": "Sopon islam",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
