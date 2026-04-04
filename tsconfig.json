@@ -5,6 +5,11 @@
     "rootDir": "./src",
     "outDir": "./dist",
 
+     "paths": {
+    "@/*": ["./src/*"],
+    "@/generated/prisma/*": ["./src/generated/prisma/*"]
+    },
+
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
     "module": "nodenext",

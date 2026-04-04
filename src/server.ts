@@ -1,10 +1,6 @@
-import express, { Application } from 'express'
-import config from './config/index.js'
-const app: Application = express()
+import app from "./app.js"
+import config from "./config/index.js"
 
-app.get('/', (req, res) => {
-    res.send({ message: 'Hello World!', port: config.port })
-})
 
 app.listen(config.port, () => {
     console.log(`Example app listening on port ${config.port}`)
