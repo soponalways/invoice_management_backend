@@ -11,6 +11,14 @@ export const auth = betterAuth({
         autoSignIn: false,
         requireEmailVerification: true,
     },
+    user: {
+        additionalFields: {
+            role: {
+                type: "string",
+                defaultValue: "USER",
+            }
+        }
+    }
 
 },
 );
